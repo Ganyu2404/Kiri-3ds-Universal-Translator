@@ -1,0 +1,37 @@
+Kiri 3ds Universal Translator - Ver 1.0.0
+=========================================
+
+Un programa para traducir juegos de 3DS al idioma que quieras.
+No hace falta instalar nada. Funciona desde esta carpeta, la pongas donde la pongas.
+
+Como empezar
+------------
+1. Mete tu juego en la carpeta "Juegos desencriptados". Tiene que estar desencriptado
+   (.cia, .cci o .3ds) y tiene que ser de tu propia consola (se saca con GodMode9).
+2. Abre Kiri.exe. Tu juego sale en la pantalla de inicio. Dale a "Crear proyecto".
+3. Traduce. Con Ctrl+S guardas. Tu trabajo queda en la carpeta "Proyectos".
+4. En "Exportar" eliges como quieres el juego (.cia, .cci o .3ds) o un parche LayeredFS.
+   Todo sale en "Juegos traducidos". El .cia solo se puede hacer si empezaste con un .cia.
+   El .cci y el .3ds son lo mismo y sirven para el emulador y para tu consola con CFW.
+
+Las carpetas se pueden mover de sitio en "Ajustes", en la pantalla de inicio.
+
+Que hay en cada carpeta
+-----------------------
+- Kiri.exe: el programa.
+- Juegos desencriptados: tus juegos.
+- Proyectos: tus proyectos de traduccion (archivos .tsproj).
+- Juegos traducidos: lo que exportas (juegos, parches, videos y subtitulos).
+- Kiri Programs: los programas extra que se bajan desde Kiri si los quieres (mobipeg, whisper,
+  llm, azahar y el conversor). Se puede cambiar de sitio en Ajustes o desde la pantalla de inicio.
+- bin: cosas tecnicas, no hace falta tocarlo. En "licencias" esta la licencia de la letra Nunito
+  que usa el programa.
+
+Cosas opcionales
+----------------
+- Para ver y exportar videos hace falta FFmpeg. En la pantalla de inicio hay un boton para instalarlo.
+- Whisper (para subtitular solo) y Azahar (un emulador de 3DS) tambien se bajan desde el programa.
+
+Este programa no trae ningun juego.
+
+Lo hizo KiriLUL: https://www.youtube.com/@KiriLUL

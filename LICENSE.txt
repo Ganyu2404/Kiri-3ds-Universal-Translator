@@ -1,0 +1,42 @@
+Kiri 3ds Universal Translator - Ver 1.0.0
+https://www.youtube.com/@KiriLUL
+
+ESPAÑOL
+-------
+Kiri es gratis pero su codigo es cerrado. Puedes:
+  - Usarlo gratis para tus traducciones.
+  - Copiar el programa tal cual, sin cambiarlo y con este archivo, para dar a otras personas.
+
+No puedes:
+  - Venderlo, ni cobrar por el, ni subirlo como si fuera tuyo.
+  - Quitar o cambiar la linea "Traducido por Kiri & (nombre)" que el programa pone en los juegos.
+  - Repartir versiones cambiadas del programa.
+
+El programa no trae juegos ni programas de otras personas. Las herramientas extra (Azahar, Whisper, llama.cpp,
+FFmpeg, Mobipeg, Batch CIA 3DS Decryptor Redux...) se descargan desde el propio programa de sus paginas oficiales
+y tienen sus propias licencias. La letra Nunito va con su licencia (SIL OFL) en la carpeta bin\licencias.
+Kiri no tiene ninguna relacion con Nintendo. Usa solo juegos tuyos.
+
+El programa se da "tal cual", sin garantia de ningun tipo. Usalo bajo tu responsabilidad.
+
+Dudas o permisos especiales: kiri3ds@gmail.com
+
+ENGLISH
+-------
+Kiri is free but its code is closed. You may:
+  - Use it for free for your translations.
+  - Copy the program as it is, unchanged and together with this file, to give to other people.
+
+You may not:
+  - Sell it, charge for it, or upload it as if it were yours.
+  - Remove or change the "Traducido por Kiri & (name)" line the program puts in the games.
+  - Distribute modified versions of the program.
+
+The program includes no games and no programs from other people. The extra tools (Azahar, Whisper, llama.cpp,
+FFmpeg, Mobipeg, Batch CIA 3DS Decryptor Redux...) are downloaded from inside the program from their official pages
+and have their own licences. The Nunito font comes with its licence (SIL OFL) in the bin\licencias folder.
+Kiri has nothing to do with Nintendo. Use only your own games.
+
+The program is provided "as is", with no warranty of any kind. Use it at your own risk.
+
+Questions or special permissions: kiri3ds@gmail.com
