@@ -69,8 +69,6 @@ Ojo: Windows puede decir que el programa es peligroso porque no esta firmado. Es
 - No trae ningun juego. Tienes que usar los tuyos.
 - No trae programas de otras personas. Las cosas extra (el modelo para traducir, Whisper, ffmpeg, el emulador
   y las herramientas de conversion) se bajan desde el programa y se guardan en la carpeta "bin\Programs".
-- No tiene nada que ver con Nintendo.
-- Es gratis, pero el codigo es cerrado.
 
 ### Algo no va bien o tienes una idea?
 
@@ -153,8 +151,6 @@ Heads up: Windows may say the program is dangerous because it is not signed. Tha
 - It comes with no games. You have to use your own.
 - It comes with no programs from other people. The extra things (the translation model, Whisper, ffmpeg, the emulator
   and the conversion tools) are downloaded from inside the program and kept in the "bin\Programs" folder.
-- It has nothing to do with Nintendo.
-- It is free, but the code is closed.
 
 ### Something is wrong, or you have an idea?
 
