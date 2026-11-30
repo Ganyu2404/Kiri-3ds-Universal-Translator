@@ -1,0 +1,8 @@
+﻿# Archivos que Kiri crea al usarse (no se suben)
+bin/logs/
+bin/Programs/
+bin/settings.json
+output/Projects/*
+output/Translated games/*
+Decrypted games/*
+!.gitkeep
