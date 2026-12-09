@@ -4,7 +4,7 @@
 
 # Kiri 3ds Universal Translator
 
-**Ver 1.1.3**
+**Ver 1.1.4**
 
 [Español](#español) · [English](#english) · [Descargar / Download](../../releases/latest) · [Issues](../../issues) · kiri3ds@gmail.com
 
