@@ -4,7 +4,7 @@
 
 # Kiri 3ds Universal Translator
 
-**Ver 1.1.4** · **Ahora Kiri es código abierto / Kiri is now open source** (Open Source 1.0.0, [GPL-3.0](LICENSE.txt))
+**Ver 1.1.5** · **Ahora Kiri es código abierto / Kiri is now open source** (Open Source 1.0.0, [GPL-3.0](LICENSE.txt))
 
 [Español](#español) · [English](#english) · [Descargar / Download](../../releases/latest) · [Issues](../../issues) · kiri3ds@gmail.com
 
@@ -15,7 +15,7 @@
 ### Kiri ahora es código abierto
 
 El código de Kiri está en **[Kiri Open Source](https://github.com/Ganyu2404/Kiri-Open-Source)**, con licencia **GPL-3.0** (primera edición: **Open Source 1.0.0**; el
-programa sigue siendo la versión 1.1.4). Allí están las instrucciones para compilarlo desde cero.
+programa sigue siendo la versión 1.1.5). Allí están las instrucciones para compilarlo desde cero.
 
 La comunidad puede mantenerlo. Te pedimos —no es obligatorio— que mantengas el nombre **Kiri**, etiquetes a
 **@Ganyu2404**, hagas el fork desde [Kiri Open Source](https://github.com/Ganyu2404/Kiri-Open-Source) y envíes tus cambios con un **Pull Request** ([cómo contribuir](https://github.com/Ganyu2404/Kiri-Open-Source/blob/main/CONTRIBUTING.md)),
@@ -108,7 +108,7 @@ Más detalles en [LICENSE.txt](LICENSE.txt).
 ### Kiri is now open source
 
 Kiri's source code is in **[Kiri Open Source](https://github.com/Ganyu2404/Kiri-Open-Source)** under **GPL-3.0** (first edition: **Open Source 1.0.0**; the program is still
-version 1.1.4). Build instructions are there.
+version 1.1.5). Build instructions are there.
 
 The community can maintain it. We ask —it is not mandatory— that you keep the name **Kiri**, tag **@Ganyu2404**, fork
 from [Kiri Open Source](https://github.com/Ganyu2404/Kiri-Open-Source) and send your changes as a **Pull Request** ([how to contribute](https://github.com/Ganyu2404/Kiri-Open-Source/blob/main/CONTRIBUTING.md)), so that 1.0.1, 1.0.2…
