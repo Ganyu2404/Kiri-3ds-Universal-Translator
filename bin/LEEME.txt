@@ -1,4 +1,4 @@
-﻿Kiri 3ds Universal Translator - Ver 1.1.4
+Kiri 3ds Universal Translator - Ver 1.1.4
 =========================================
 
 ESPAÑOL
@@ -26,7 +26,7 @@ Qué hay en cada carpeta
     bin\Kiri       el programa (no lo muevas ni lo borres)
     bin\Programs   programas extra que se bajan desde Kiri si los quieres (Mobipeg, Whisper, llama.cpp, Azahar, conversor, FFmpeg)
     bin\logs       registros (arranque.log)
-    bin\licenses   licencia de la letra Nunito que usa el programa
+    bin\licenses   licencias (letra Nunito, partes de FFmpeg y Mobipeg, .NET)
 
 Cosas opcionales
 - Para ver y exportar vídeos hace falta FFmpeg. En la pantalla de inicio hay un botón para instalarlo.
@@ -44,7 +44,8 @@ Si no abre
 - Si sale un error, el detalle queda en bin\logs\arranque.log (o %LOCALAPPDATA%\Kiri\logs\arranque.log).
   No lleva datos personales: mándalo a KiriLUL junto con tu versión de Windows (winver).
 
-Este programa no trae ningún juego. Lo hizo KiriLUL: https://www.youtube.com/@KiriLUL
+Este programa no trae ningún juego. Kiri 3ds Universal Translator, creado originalmente por KiriLUL: https://www.youtube.com/@KiriLUL
+Edición Open Source 1.0.0 (programa 1.1.4). Software libre, GPL-3.0, sin garantía: ver LICENSE. Código: https://github.com/Ganyu2404/Kiri-Open-Source
 
 
 ENGLISH
@@ -72,7 +73,7 @@ What is in each folder
     bin\Kiri       the program (do not move or delete it)
     bin\Programs   extra programs downloaded from Kiri if you want them (Mobipeg, Whisper, llama.cpp, Azahar, converter, FFmpeg)
     bin\logs       logs (arranque.log)
-    bin\licenses   licence of the Nunito font the program uses
+    bin\licenses   licences (Nunito font, parts from FFmpeg and Mobipeg, .NET)
 
 Optional things
 - FFmpeg is needed to view and export videos. There is a button on the start screen to install it.
@@ -90,4 +91,5 @@ If it does not open
 - If an error appears, the details are in bin\logs\arranque.log (or %LOCALAPPDATA%\Kiri\logs\arranque.log).
   It has no personal data: send it to KiriLUL together with your Windows version (winver).
 
-This program includes no games. Made by KiriLUL: https://www.youtube.com/@KiriLUL
+This program includes no games. Kiri 3ds Universal Translator, creado originalmente por KiriLUL: https://www.youtube.com/@KiriLUL
+Open Source edition 1.0.0 (program 1.1.4). Free software, GPL-3.0, no warranty: see LICENSE. Source: https://github.com/Ganyu2404/Kiri-Open-Source

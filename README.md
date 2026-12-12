@@ -1,16 +1,25 @@
-﻿<p align="center">
+<p align="center">
   <img src="bin/banner.png" alt="Kiri 3ds Universal Translator" width="100%">
 </p>
 
 # Kiri 3ds Universal Translator
 
-**Ver 1.1.4**
+**Ver 1.1.4** · **Ahora Kiri es código abierto / Kiri is now open source** (Open Source 1.0.0, [GPL-3.0](LICENSE.txt))
 
 [Español](#español) · [English](#english) · [Descargar / Download](../../releases/latest) · [Issues](../../issues) · kiri3ds@gmail.com
 
 ---
 
 ## Español
+
+### Kiri ahora es código abierto
+
+El código de Kiri está en **[Kiri Open Source](https://github.com/Ganyu2404/Kiri-Open-Source)**, con licencia **GPL-3.0** (primera edición: **Open Source 1.0.0**; el
+programa sigue siendo la versión 1.1.4). Allí están las instrucciones para compilarlo desde cero.
+
+La comunidad puede mantenerlo. Te pedimos —no es obligatorio— que mantengas el nombre **Kiri**, etiquetes a
+**@Ganyu2404**, hagas el fork desde [Kiri Open Source](https://github.com/Ganyu2404/Kiri-Open-Source) y envíes tus cambios con un **Pull Request** ([cómo contribuir](https://github.com/Ganyu2404/Kiri-Open-Source/blob/main/CONTRIBUTING.md)),
+para que salgan las 1.0.1, 1.0.2… Nosotros seguiremos actualizándolo.
 
 Hola! Esto es **Kiri**, un programa para traducir juegos de 3DS al idioma que tu quieras.
 Lo haces con tus propios juegos, que tienes que sacar tu mismo de tu consola y desencriptar.
@@ -83,16 +92,27 @@ Todo lo que me cuentes, tus ideas y las cosas que no funcionan, me ayuda a que K
 
 ### Condiciones de uso
 
-- Es gratis y puedes usarlo para tus traducciones.
+- Es software libre (GPL-3.0): puedes usarlo, estudiarlo, cambiarlo y compartirlo. Si repartes el programa o una
+  versión cambiada, tienes que ofrecer su código con la misma licencia.
+- Hay que conservar el crédito «Kiri 3ds Universal Translator, creado originalmente por KiriLUL» en el código y en
+  «Acerca de», y marcar las versiones modificadas como tales.
 - Los juegos que traduzcas llevan una linea que dice "Traducido por Kiri & (tu nombre)". Por favor no la quites.
-- No se puede vender el programa ni subirlo como si fuera tuyo.
-- El programa se da tal cual, sin garantia. Usalo bajo tu responsabilidad.
+- Usa solo juegos tuyos. El programa se da tal cual, sin garantia.
 
-Mas detalles en [LICENSE.txt](LICENSE.txt).
+Más detalles en [LICENSE.txt](LICENSE.txt).
 
 ---
 
 ## English
+
+### Kiri is now open source
+
+Kiri's source code is in **[Kiri Open Source](https://github.com/Ganyu2404/Kiri-Open-Source)** under **GPL-3.0** (first edition: **Open Source 1.0.0**; the program is still
+version 1.1.4). Build instructions are there.
+
+The community can maintain it. We ask —it is not mandatory— that you keep the name **Kiri**, tag **@Ganyu2404**, fork
+from [Kiri Open Source](https://github.com/Ganyu2404/Kiri-Open-Source) and send your changes as a **Pull Request** ([how to contribute](https://github.com/Ganyu2404/Kiri-Open-Source/blob/main/CONTRIBUTING.md)), so that 1.0.1, 1.0.2…
+can come out. We will keep updating it.
 
 Hi! This is **Kiri**, a program to translate 3DS games into any language you want.
 You use your own games: you have to dump them from your own console and decrypt them yourself.
@@ -165,9 +185,11 @@ Everything you tell me, your ideas and the things that do not work, helps Kiri e
 
 ### Terms of use
 
-- It is free and you can use it for your translations.
+- It is free software (GPL-3.0): you may use, study, change and share it. If you distribute the program or a modified
+  version, you must offer its source code under the same licence.
+- The credit "Kiri 3ds Universal Translator, creado originalmente por KiriLUL" must be kept in the code and in
+  "About", and modified versions must be marked as such.
 - The games you translate carry a line that says "Traducido por Kiri & (your name)". Please do not remove it.
-- You may not sell the program or upload it as if it were yours.
-- The program is provided as it is, with no warranty. Use it at your own risk.
+- Use only your own games. The program is provided as it is, with no warranty.
 
 More details in [LICENSE.txt](LICENSE.txt).
