@@ -11,7 +11,7 @@ labels: bug
 
 **Que paso? / What happened?** (si sale un mensaje de error, copialo o pon una captura / if an error message shows up, copy it or add a screenshot)
 
-**Version de Kiri / Kiri version:** 1.1.5
+**Version de Kiri / Kiri version:** 1.1.6
 
 **Windows:** (10 / 11)
 
